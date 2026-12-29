@@ -1,3 +1,6 @@
 [submodule "lib/Arduino-FOC"]
 	path = lib/Arduino-FOC
 	url = https://github.com/simplefoc/Arduino-FOC.git
+[submodule "lib/ESP32-TWAI-CAN"]
+	path = lib/ESP32-TWAI-CAN
+	url = https://github.com/handmade0octopus/ESP32-TWAI-CAN.git
