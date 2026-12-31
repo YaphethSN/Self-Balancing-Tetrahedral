@@ -1,7 +1,8 @@
 # Self-Balancing-Tetrahedral
 self balancing tetrahedral using flywheels and etc
 
-Welp time to start commiting and uploading stuff, TIME TO PULL ALLNIGHTERS!!!.
+## Public Onshape Link
+https://cad.onshape.com/documents/7ca6428c36ed71f82f23007d/w/17a74ca4459233123a35c032/e/0aca0b7236f27bdafdba3da6
 
 ## AI disclosure
  used claude to expand my MuJoCo setup for  simulations expanded from a simple MuJoCo boilerplate(which will not be used or present in the real robot). 
